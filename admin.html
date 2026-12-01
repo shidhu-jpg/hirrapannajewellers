@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Owner dashboard | Hira Panna Jewellers</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<form id="login" class="login" hidden>
+  <img src="icon.svg" width="54" height="61" alt="">
+  <h1>Owner login</h1>
+  <label>Email<input name="email" type="email" required autocomplete="username"></label>
+  <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+  <button class="btn">Log in</button>
+  <p class="err" id="loginErr" role="alert"></p>
+  <a href="./">Back to website</a>
+</form>
+
+<div id="app" hidden>
+  <header>
+    <a class="brand" href="./"><img src="icon.svg" width="32" height="36" alt=""><b>हीरा पन्ना</b></a>
+    <nav id="tabs" aria-label="Dashboard"></nav>
+    <button class="plain" id="logout" type="button">Log out</button>
+  </header>
+  <p class="warn" id="previewWarn" hidden>Preview mode. Everything works, but changes stay in this browser only until Supabase is connected in js/config.js. <button class="plain" id="reset" type="button">Reset preview</button></p>
+  <main id="view"></main>
+</div>
+
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/db.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

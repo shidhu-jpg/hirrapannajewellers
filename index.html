@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hira Panna Jewellers, Motihari | Gold, Silver and Diamond Jewellery</title>
+<meta name="description" content="Hira Panna Jewellers (हीरा पन्ना ज्वेलर्स), Balua, Motihari. 916 hallmarked gold, silver and diamond jewellery. See designs, check today's rate and enquire on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hira Panna Jewellers, Motihari">
+<meta property="og:description" content="916 hallmarked gold, silver and diamond jewellery beside Pandey College, Balua, Motihari.">
+<meta property="og:image" content="https://shidhu-jpg.github.io/hirrapannajewellers/images/og.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"JewelryStore","name":"Hira Panna Jewellers","alternateName":"हीरा पन्ना ज्वेलर्स","telephone":"+919708047000","address":{"@type":"PostalAddress","streetAddress":"Tal, Netajee Subhash Colony, Balua","addressLocality":"Motihari","addressRegion":"Bihar","postalCode":"845401","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":26.6478438,"longitude":84.9035273},"hasMap":"https://maps.app.goo.gl/UCnwdRSdHo9WEgc4A"}
+</script>
+</head>
+<body>
+<a class="skip" href="#collection">Skip to jewellery</a>
+<p class="announce" id="announce" hidden></p>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home">
+      <img src="icon.svg" width="38" height="43" alt="">
+      <span><b data-s="shop_name_hi">हीरा पन्ना ज्वेलर्स</b><small data-s="shop_name">Hira Panna Jewellers</small></span>
+    </a>
+    <nav id="nav" aria-label="Main">
+      <a href="#collection">Jewellery</a><a href="#bridal">Bridal</a><a href="#rates">Today's rate</a><a href="#shop">Our shop</a><a href="#visit">Visit</a>
+    </nav>
+    <div class="top-act">
+      <button class="icon-btn" id="openWish" type="button" aria-label="Saved pieces">
+        <svg viewBox="0 0 24 24"><path d="M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7l.7.7.7-.7a5 5 0 0 1 7.1 7z"/></svg><span id="wishCount" hidden></span>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="kicker">आपके शहर मोतिहारी में</p>
+        <h1><span lang="hi">हीरा पन्ना</span><em>Diamond and emerald.<br>It is right there in our name.</em></h1>
+        <p class="lead">916 (22ct) hallmarked gold, silver and diamond jewellery, beside Pandey College in Balua.</p>
+        <div class="row">
+          <a class="btn" href="#collection">See the jewellery</a>
+          <a class="btn line" data-wa="Namaste, I would like to know about your jewellery." href="#visit">Ask on WhatsApp</a>
+        </div>
+      </div>
+      <div class="gems">
+        <figure class="gem gem-main"><img src="images/lt-e2.webp" width="900" height="1350" alt="Gold drop earrings on white cloth" fetchpriority="high"></figure>
+        <figure class="gem gem-small"><img src="images/lt-r5.webp" width="599" height="599" alt="Ring with a pink stone and diamond halo"></figure>
+        <svg class="star s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 8 4 11.200 12 12-8 .8-11.200 4-12 12-.8-8-4-11.200-12-12 8-.8 11.200-4 12-12z"/></svg>
+        <svg class="star s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 8 4 11.200 12 12-8 .8-11.200 4-12 12-.8-8-4-11.200-12-12 8-.8 11.200-4 12-12z"/></svg>
+        <svg class="star s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.8 8 4 11.200 12 12-8 .8-11.200 4-12 12-.8-8-4-11.200-12-12 8-.8 11.200-4 12-12z"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="rates" id="rates" aria-label="Today's rate">
+    <div class="wrap" id="rateStrip"></div>
+  </section>
+
+  <section class="wrap sec" id="offersSec" hidden><h2>Running offers</h2><div class="offers" id="offers"></div></section>
+
+  <section class="wrap sec">
+    <div class="sec-head"><h2>Shop by piece</h2></div>
+    <div class="cats" id="cats"></div>
+  </section>
+
+  <section class="wrap sec" id="collection">
+    <div class="sec-head"><h2>Jewellery</h2><p id="count" aria-live="polite"></p></div>
+    <p class="note" id="previewNote" hidden></p>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search by name or code" aria-label="Search jewellery">
+      <select id="fCat" aria-label="Type"></select>
+      <select id="fMetal" aria-label="Metal"><option value="">All metals</option><option>Gold</option><option>Silver</option><option>Diamond</option><option>Platinum</option><option>Other</option></select>
+      <select id="fTag" aria-label="Collection"><option value="">Everything</option><option value="is_featured">Favourites</option><option value="is_new">New designs</option><option value="is_bridal">Bridal</option></select>
+      <select id="sort" aria-label="Sort"><option value="">Our order</option><option value="new">Newest first</option><option value="light">Lightest first</option><option value="heavy">Heaviest first</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="center"><button class="btn line" id="more" type="button" hidden>Show more</button></div>
+  </section>
+
+  <section class="bridal" id="bridal"><div class="wrap bridal-in">
+    <div class="bridal-img"><img src="images/hero.webp" width="1200" height="1500" loading="lazy" alt="Bride in red wearing a layered necklace, earrings and maang tikka"></div>
+    <div class="bridal-text">
+      <h2>दुल्हन के लिए</h2>
+      <p>Haar, jhumka, maang tikka, nath, kangan. Tell us the wedding date and budget, then come with the family and compare sets side by side.</p>
+      <div class="row"><button class="btn" type="button" data-tag="is_bridal">See bridal pieces</button><a class="btn line" href="#visit" data-kind="custom">Order a set</a></div>
+    </div>
+  </div></section>
+
+  <section class="wrap sec calc-sec">
+    <div>
+      <h2>Work out the price</h2>
+      <p>Enter the weight and making charge of any piece. We use the rate in the box, add making and stones, then GST.</p>
+      <p class="muted">An estimate for planning. The bill at the counter uses that day's rate and the exact weight.</p>
+    </div>
+    <form class="calc" id="calc">
+      <label>Purity<select name="purity"><option>22K</option><option>24K</option><option>18K</option><option>14K</option><option>Silver</option></select></label>
+      <label>Rate per gram (₹)<input name="rate" type="number" min="0" step="0.01" inputmode="decimal"></label>
+      <label>Weight (g)<input name="weight" type="number" min="0" step="0.001" inputmode="decimal" value="10"></label>
+      <label>Making charge (%)<input name="making" type="number" min="0" max="100" step="0.1" inputmode="decimal" value="10"></label>
+      <label>Stone value (₹)<input name="stone" type="number" min="0" step="1" inputmode="numeric" value="0"></label>
+      <output id="calcOut"></output>
+    </form>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="wrap shop-in">
+      <figure class="shop-front"><img src="images/shop-front.webp" width="1290" height="1320" loading="lazy" alt="Front of Hira Panna Jewellers, Motihari, with its red signboard and glass showroom"></figure>
+      <div class="shop-text">
+        <h2>Look for the red front</h2>
+        <p>The signboard is lit, the glass runs the full width of the shop, and the pieces are on display from the road. Come in, sit down and try things on.</p>
+        <ul class="deals"><li><b>सोना</b>916 (22ct) hallmarked gold</li><li><b>चाँदी</b>Silver</li><li><b>हीरा</b>Diamond</li></ul>
+        <figure class="shop-window"><img src="images/shop-window.webp" width="1300" height="880" loading="lazy" alt="Lit display cases seen through the showroom glass"></figure>
+      </div>
+    </div>
+    <div class="wrap gallery" id="gallery"></div>
+  </section>
+
+  <section class="wrap sec visit" id="visit">
+    <div>
+      <h2>Come and see us</h2>
+      <dl class="facts" id="facts"></dl>
+      <div class="row" id="visitBtns"></div>
+      <iframe class="map" title="Map to Hira Panna Jewellers" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="https://maps.google.com/maps?q=26.6478438,84.9035273&z=17&output=embed"></iframe>
+    </div>
+    <form class="enq" id="enq">
+      <h3>Send an enquiry</h3>
+      <label>I want to<select name="kind"><option value="general">Ask something</option><option value="visit">Book a visit</option><option value="custom">Order a custom or bridal piece</option><option value="product">Ask about saved pieces</option></select></label>
+      <label>Your name<input name="name" required minlength="2" maxlength="80" autocomplete="name"></label>
+      <label>Mobile number<input name="phone" required type="tel" pattern="[0-9+ \-]{10,16}" title="A 10 digit mobile number" autocomplete="tel"></label>
+      <label id="dateField" hidden>Visit date<input name="visit_date" type="date"></label>
+      <label>Message<textarea name="message" rows="4" maxlength="1000"></textarea></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <p class="items" id="enqItems" hidden></p>
+      <button class="btn wide" id="enqBtn">Send enquiry</button>
+      <p class="status" id="enqStatus" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b class="foot-name" data-s="shop_name_hi">हीरा पन्ना ज्वेलर्स</b><p id="footAddr"></p></div>
+    <div class="foot-links" id="footLinks"></div>
+    <p class="fine">© <span id="yr"></span> <span data-s="shop_name">Hira Panna Jewellers</span> · <a href="admin.html">Owner login</a></p>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa="Namaste, I would like to know about your jewellery." href="#visit" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zM8.6 7.6c.5-.3.9 0 1.1.5l.6 1.4c.1.4-.2.7-.6 1.2.7 1.5 1.8 2.5 3.4 3.2.5-.6.8-1 1.2-.8l1.5.7c.4.2.6.5.4 1-.4 1.2-1.5 1.7-2.6 1.4-3.2-.8-5.4-3-6.2-5.9-.3-1.2.3-2.2 1.2-2.7z"/></svg></a>
+
+<dialog id="pd" class="pd" aria-label="Piece details"></dialog>
+<dialog id="wish" class="wish" aria-label="Saved pieces"></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/vendor/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/db.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
