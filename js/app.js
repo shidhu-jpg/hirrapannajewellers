@@ -43,6 +43,7 @@
   function renderRates() {
     const rows = [["24K gold", S.rate_24k], ["22K gold (916)", S.rate_22k], ["18K gold", S.rate_18k], ["14K gold", S.rate_14k], ["Silver", S.rate_silver]]
       .filter(r => Number(r[1]));
+    if (window.HPTicker) HPTicker.shop(S);
     const ask = waLink("Namaste, what is today's gold and silver rate?");
     $("rateStrip").innerHTML = rows.length
       ? rows.map(([n, v]) => `<div class="rate"><small>${n}</small><b>${perGram(v)} /g</b></div>`).join("") +

@@ -4,5 +4,7 @@
 window.HP_CONFIG = {
   supabaseUrl: "https://iuugldxfkgexsjbbtkxe.supabase.co",
   supabaseKey: "sb_publishable_-485ei_a_618HdVhyZnk3Q_-B1alTWF",
-  bucket: "shop-images"
+  bucket: "shop-images",
+  // Header price band: % added to world spot price for Indian import duty (GST is added at billing).
+  marketPremium: 6
 };
