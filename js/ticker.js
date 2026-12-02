@@ -77,6 +77,17 @@
     }
   };
 
+  // Slide the band away while scrolling down; bring it back when scrolling up or near the top.
+  const top = box.closest(".top");
+  let lastY = scrollY;
+  addEventListener("scroll", () => {
+    const yNow = scrollY;
+    if (yNow < 60) top.classList.remove("tk-off");
+    else if (yNow > lastY + 4) top.classList.add("tk-off");
+    else if (yNow < lastY - 4) top.classList.remove("tk-off");
+    if (Math.abs(yNow - lastY) > 4) lastY = yNow;
+  }, { passive: true });
+
   load();
   setInterval(() => { if (!document.hidden) load(); }, REFRESH);
 })();
